@@ -1,0 +1,54 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+}
+
+.container{
+    text-align:center;
+}
+
+h1{
+    margin-bottom:30px;
+    font-size:40px;
+}
+
+#countdown{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+}
+
+.box{
+    background:rgba(255,255,255,0.15);
+    padding:20px;
+    width:120px;
+    border-radius:15px;
+    backdrop-filter:blur(8px);
+}
+
+.box span{
+    font-size:50px;
+    font-weight:bold;
+}
+
+.box p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+#message{
+    margin-top:30px;
+    color:yellow;
+}
